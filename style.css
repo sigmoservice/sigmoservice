@@ -1,0 +1,686 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #ffffff;
+  color: #222222;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+}
+
+.site-wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #222222;
+  padding: 15px 5px 20px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-star {
+  font-size: 36px;
+  color: #5555cc;
+}
+
+.logo-area h1 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.logo-area p {
+  margin: 5px 0 0;
+  font-size: 10px;
+  color: #888888;
+  letter-spacing: 1px;
+}
+
+.header-status {
+  font-size: 10px;
+  color: #777777;
+}
+
+.status-light {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #55aa77;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 15px 0;
+  border-bottom: 1px dotted #aaaaaa;
+}
+
+.navigation a {
+  color: #333333;
+  text-decoration: none;
+  padding: 5px 12px;
+  border: 1px solid #cccccc;
+  font-size: 11px;
+}
+
+.navigation a:hover {
+  color: white;
+  background: #333333;
+}
+
+/* MAIN */
+
+main {
+  padding-top: 30px;
+}
+
+.welcome-message {
+  text-align: center;
+  margin-bottom: 35px;
+  letter-spacing: 2px;
+  font-size: 12px;
+  color: #5555aa;
+}
+
+.welcome-message span {
+  padding: 0 8px;
+}
+
+/* SECTION */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  font-size: 11px;
+}
+
+/* GREETING CARD */
+
+.card {
+  position: relative;
+  border: 1px solid #aaaaaa;
+  padding: 35px 25px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.card-decoration {
+  color: #7777bb;
+  letter-spacing: 12px;
+  margin: 10px 0 20px;
+  font-size: 17px;
+}
+
+.card h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.sub-heading {
+  color: #888888;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.image-placeholder {
+  min-height: 260px;
+  margin: 30px auto;
+  max-width: 500px;
+  background: #f5f5f5;
+  border: 1px dashed #bbbbbb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #999999;
+}
+
+.placeholder-icon {
+  font-size: 45px;
+}
+
+.image-placeholder p {
+  font-size: 10px;
+}
+
+.greeting-text {
+  line-height: 2;
+  font-size: 12px;
+}
+
+/* ABOUT */
+
+.about-section,
+.links-section {
+  margin-top: 50px;
+}
+
+.about-section > p {
+  line-height: 2;
+  font-size: 12px;
+}
+
+/* LINKS */
+
+.link-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.web-button {
+  display: inline-block;
+  border: 1px solid #aaaaaa;
+  padding: 10px 15px;
+  color: #444444;
+  text-decoration: none;
+  font-size: 10px;
+  background: #fafafa;
+}
+
+.web-button:hover {
+  background: #eeeeff;
+  border-color: #7777bb;
+}
+
+/* SECRET BUTTON */
+
+.secret-area {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.secret-area button {
+  background: white;
+  border: 1px solid #999999;
+  padding: 10px 20px;
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.secret-area button:hover {
+  background: #eeeeff;
+}
+
+#secret-message {
+  display: none;
+  color: #7777bb;
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  margin-top: 60px;
+  border-top: 1px solid #cccccc;
+  padding: 20px 0;
+  text-align: center;
+  color: #999999;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+  body {
+    padding: 15px 12px;
+  }
+
+  .site-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .logo-area h1 {
+    font-size: 19px;
+  }
+
+  .header-status {
+    font-size: 8px;
+  }
+
+  .card {
+    padding: 25px 12px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+}
+
+/* DREAMCORE ATMOSPHERE */
+
+.atmosphere {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin: 0 auto 45px;
+  padding: 18px;
+  border-top: 1px dotted #dddddd;
+  border-bottom: 1px dotted #dddddd;
+}
+
+.atmosphere-symbol {
+  color: #7777bb;
+  font-size: 28px;
+  animation: floating 3s ease-in-out infinite;
+}
+
+.wing-right {
+  animation-delay: 1.5s;
+}
+
+.signal-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.signal-label {
+  color: #7777bb;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.signal-text {
+  color: #999999;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* DREAMCORE CARD DETAILS */
+
+.card {
+  overflow: hidden;
+}
+
+.card::before {
+  content: "✧";
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: #aaaadd;
+  font-size: 18px;
+}
+
+.card::after {
+  content: "☾";
+  position: absolute;
+  bottom: 18px;
+  right: 20px;
+  color: #aaaadd;
+  font-size: 18px;
+}
+
+/* SYSTEM MESSAGE */
+
+.secret-area button {
+  transition: all 0.3s ease;
+}
+
+.secret-area button:hover {
+  color: #5555aa;
+  border-color: #7777bb;
+  letter-spacing: 2px;
+}
+
+/* IMAGE LIGHTBOX */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 30px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  background: white;
+  border: 1px solid #aaaaaa;
+  padding: 10px 15px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  color: #333333;
+}
+
+.lightbox-close:hover {
+  background: #eeeeff;
+  border-color: #7777bb;
+}
+
+.lightbox-inner {
+  max-width: 90%;
+  max-height: 80vh;
+  text-align: center;
+}
+
+.lightbox-inner img {
+  display: none;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+}
+
+.lightbox-inner img.visible {
+  display: block;
+}
+
+.lightbox-inner p {
+  color: #7777bb;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+.lightbox-footer {
+  position: absolute;
+  bottom: 20px;
+  color: #aaaaaa;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 500px) {
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox-close {
+    top: 15px;
+    right: 15px;
+  }
+}
+
+.image-placeholder:has(img) {
+  padding: 0;
+  background: transparent;
+  border: none;
+  min-height: auto;
+}
+
+.image-placeholder img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+  transition: opacity 0.3s ease;
+}
+
+.image-placeholder img:hover {
+  opacity: 0.85;
+}
+
+/* ENTRANCE PAGE */
+
+#entrance-page {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.entrance-content {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+.entrance-label {
+  color: #7777bb;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.entrance-logo {
+  margin: 25px 0 5px;
+  font-size: clamp(30px, 6vw, 48px);
+  letter-spacing: -2px;
+}
+
+.entrance-subtitle {
+  color: #999999;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.entrance-visual {
+  margin: 35px auto;
+  height: 220px;
+  background: #f8f8fa;
+  border: 1px solid #dddddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.entrance-visual span {
+  color: #7777bb;
+  font-size: 38px;
+  animation: floating 3s ease-in-out infinite;
+}
+
+.entrance-visual p {
+  color: #aaaaaa;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.entrance-message {
+  color: #777777;
+  font-size: 10px;
+  line-height: 2;
+  letter-spacing: 2px;
+}
+
+.entrance-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.entrance-buttons button {
+  min-width: 110px;
+  padding: 12px 20px;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: white;
+  border: 1px solid #aaaaaa;
+  transition: all 0.3s ease;
+}
+
+#enter-button {
+  background: #222222;
+  color: white;
+  border-color: #222222;
+}
+
+#enter-button:hover {
+  background: #7777bb;
+  border-color: #7777bb;
+}
+
+#leave-button:hover {
+  background: #eeeeff;
+  color: #5555aa;
+}
+
+.entrance-copyright {
+  margin-top: 45px;
+  font-size: 9px;
+  color: #aaaaaa;
+}
+
+#leave-message {
+  display: none;
+  margin-top: 25px;
+  color: #7777bb;
+  font-size: 10px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+/* MAIN SITE */
+
+#site-content {
+  display: none;
+}
+
+#site-content.visible {
+  display: block;
+}
+
+/* VISITOR COUNTER */
+
+#visitor-count {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px auto;
+  font-family: monospace;
+  color: #777;
+}
+
+.visitor-label {
+  display: inline-block;
+  width: auto;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+#visitor-number {
+  display: inline-block;
+  width: auto;
+  min-height: auto;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 3px;
+  line-height: normal;
+  color: #222;
+}
+
+/* =================================
+   GREETING CARD FLIP ANIMATION
+================================= */
+
+.greeting-flip-card {
+    width: 100%;
+    perspective: 1200px;
+    cursor: pointer;
+}
+
+.greeting-flip-inner {
+    position: relative;
+    width: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease-in-out;
+}
+
+.greeting-card-front,
+.greeting-card-back {
+    width: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.greeting-card-front {
+    position: relative;
+}
+
+.greeting-card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+}
+
+.greeting-card-front img,
+.greeting-card-back img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.greeting-flip-card.flipped .greeting-flip-inner {
+    transform: rotateY(180deg);
+}
+
+/* SIGMO RETRO WEB BANNER */
+
+.sigmo-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto 5px;
+}
+
+.sigmo-banner img {
+    width: 88px;
+    height: 31px;
+    display: block;
+    image-rendering: pixelated;
+}
